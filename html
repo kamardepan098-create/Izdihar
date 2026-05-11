@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panah Menuju Kesuksesan</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #0f172a, #1e293b);
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }.container {
+  position: relative;
+  width: 80%;
+  height: 200px;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  transform: translateY(-50%);
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 120px;
+  height: 20px;
+  background: #38bdf8;
+  border-radius: 10px;
+  transform: translateY(-50%);
+  animation: moveArrow 4s infinite ease-in-out;
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+.arrow::after {
+  content: "";
+  position: absolute;
+  right: -25px;
+  top: -10px;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 30px solid #38bdf8;
+}
+
+.text {
+  position: absolute;
+  width: 100%;
+  top: 20px;
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes moveArrow {
+  0% {
+    left: 0;
+  }
+  50% {
+    left: calc(100% - 150px);
+  }
+  100% {
+    left: 0;
+  }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #38bdf8;
+  }
+  to {
+    text-shadow: 0 0 25px #38bdf8, 0 0 40px #38bdf8;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="text">PANAH MENUJU KESUKSESAN</div>
+    <div class="line"></div>
+    <div class="arrow"></div>
+  </div>
+</body>
+</html>
