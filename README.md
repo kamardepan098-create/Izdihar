@@ -1,2 +1,0 @@
-# Izdihar
-Valentine ambatukam
